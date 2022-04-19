@@ -1,26 +1,18 @@
-import React from 'react';
-import logo from './logo.svg';
-import './App.css';
+import InputBox from './components/InputBox';
+import ColourBlocks from './components/ColourBlocks';
+import SampleText from './components/SampleText';
+import HTMLColourList from './components/HTMLColourList';
 
-function App() {
-  return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.tsx</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+const App = () => (
+  <main>
+    <h1>Palette Visualiser</h1>
+    <div className="container">
+      <InputBox />
+      <ColourBlocks />
+      <SampleText />
+      <HTMLColourList />
     </div>
-  );
-}
+  </main>
+);
 
 export default App;
