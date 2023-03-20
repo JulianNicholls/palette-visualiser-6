@@ -2,12 +2,7 @@ import React, { useState, useContext } from 'react';
 
 import useLocalStorage from '../hooks/useLocalStorage';
 
-import {
-  rgbStrToObject,
-  rgbObjectToStr,
-  RGBtoHSL,
-  HSLtoRGB,
-} from '../conversions';
+import { rgbStrToObject, rgbObjectToStr, RGBtoHSL, HSLtoRGB } from '../conversions';
 
 const LS_PALETTE_KEY = 'pv33';
 const DEFAULT_RGBS = ['#336699', '#669933', '#996633', '#663399', '#339966'];
@@ -32,13 +27,8 @@ interface ColourState {
 
 const ColourContext = React.createContext<ColourState>({} as ColourState);
 
-export const ColourProvider = ({
-  children,
-}: JSX.ElementChildrenAttribute): JSX.Element => {
-  const [rgbs, setRGBs] = useLocalStorage<Array<string>>(
-    LS_PALETTE_KEY,
-    DEFAULT_RGBS
-  );
+export const ColourProvider = ({ children }: { children: React.ReactNode }): JSX.Element => {
+  const [rgbs, setRGBs] = useLocalStorage<Array<string>>(LS_PALETTE_KEY, DEFAULT_RGBS);
   const [hsls, setHSLs] = useState<Array<HSL>>(HSLsFromRGBs(rgbs));
   const [selected, setSelected] = useState<SelectedColour>(DEFAULT_SELECT);
 
