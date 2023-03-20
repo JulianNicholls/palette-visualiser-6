@@ -2,6 +2,7 @@
   "name": "palette-visualiser-6",
   "version": "6.1.0",
   "private": true,
+  "homepage": "visualiser",
   "dependencies": {
     "@testing-library/jest-dom": "^5.16.5",
     "@testing-library/react": "^14.0.0",
