@@ -204,13 +204,17 @@ h1 {
     outline: none;
 
     &:hover {
-      color:aqua;
+      color: aqua;
       outline: 1px solid aqua;
     }
   }
 
   .html-colour-list__colour-name {
     cursor: pointer;
+
+    &:hover {
+      outline: 1px solid black;
+    }
   }
 }
 
